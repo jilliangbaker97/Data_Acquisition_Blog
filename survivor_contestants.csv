@@ -1,0 +1,360 @@
+Name,Age,Hometown,Profession,Season,Finish,SeasonSize,FinishPct
+Eric Abraham,51,"San Antonio, TX",Cyber Security Analyst,Survivor 41,18,18,0.0
+Sara Wilsn,24,"Boston, MA",Healthcare Consultant,Survivor 41,17,18,5.882352941176472
+David Vce,35,"Chicago, IL",Neurosurgeon,Survivor 41,16,18,11.764705882352944
+Brad Reese,50,"Shawnee, WY",Rancher,Survivor 41,15,18,17.647058823529417
+"Jairus ""JD"" Rbinsn",20,"Oklahoma City, OK",College Student,Survivor 41,14,18,23.529411764705888
+Genie Chen,46,"Portland, OR",Grocery Clerk,Survivor 41,13,18,29.411764705882348
+Sydney Segal,26,"Brooklyn, NY",Law Student,Survivor 41,12,18,35.29411764705882
+Tiffany Seely,47,"Plainview, NY",Teacher,Survivor 41,11,18,41.17647058823529
+Naseer Muttalif,37,"Morgan Hill, CA",Sales Manager,Survivor 41,10,18,47.05882352941176
+"Evelyn ""Evvie"" Jagda",28,"Arlington, MA",PhD Student,Survivor 41,9,18,52.94117647058824
+"Shantel ""Shan"" Smith",34,"Washington, DC",Pastor,Survivor 41,8,18,58.82352941176471
+Liana Wallace,20,"Washington, DC",College Student,Survivor 41,7,18,64.70588235294117
+Danny McCray,33,"Frisco, TX",Ex-NFL Player,Survivor 41,6,18,70.58823529411764
+Ricard Fyé,31,"Sedro-Woolley, WA",Flight Attendant,Survivor 41,5,18,76.47058823529412
+Heather Aldret,52,"Charleston, SC",Stay-at-Home Mom,Survivor 41,4,18,82.35294117647058
+"Alexander ""Xander"" Hastings",21,"Chicago, IL",App Developer,Survivor 41,3,18,88.23529411764706
+Deshawn Radden,26,"Miami, FL",Medical Student,Survivor 41,2,18,94.11764705882352
+Erika Casupanan,32,"Toronto, ON (Canada)",Communications Manager,Survivor 41,1,18,100.0
+Jacksn Fx,48,"Houston, TX",Healthcare Worker,Survivor 42,18,18,0.0
+"Zachary ""Zach"" Wurtenberger",22,"St. Louis, MO",Student,Survivor 42,17,18,5.882352941176472
+Marya Sherrn,47,"Noblesville, IN",Stay-at-Home Mom,Survivor 42,16,18,11.764705882352944
+Jenny Kim,43,"Brooklyn, NY",Creative Director,Survivor 42,15,18,17.647058823529417
+Swati Gel,19,"Palo Alto, CA",Ivy League Student,Survivor 42,14,18,23.529411764705888
+Daniel Strunk,30,"New Haven, CT",Law Clerk,Survivor 42,13,18,29.411764705882348
+Lydia Meredith,22,"Santa Monica, CA",Waitress,Survivor 42,12,18,35.29411764705882
+Chanelle Hwell,29,"New York, NY",Executive Recruiter,Survivor 42,11,18,41.17647058823529
+Rcksry Bailey,44,"Las Vegas, NV",Stay-at-Home Dad,Survivor 42,10,18,47.05882352941176
+Tri Meehan,25,"Rogers, AR",Therapist,Survivor 42,9,18,52.94117647058824
+Hai Giang,29,"New Orleans, LA",Data Scientist,Survivor 42,8,18,58.82352941176471
+"Andrea ""Drea"" Wheeler",35,"Montreal, QC (Canada)",Fitness Consultant,Survivor 42,7,18,64.70588235294117
+Omar Zaheer,31,"Whitby, ON (Canada)",Veterinarian,Survivor 42,6,18,70.58823529411764
+Lindsay Dlashewich,31,"Asbury Park, NJ",Dietitian,Survivor 42,5,18,76.47058823529412
+Jnathan Yung,29,"Gulf Shores, AL",Beach Service Company Owner,Survivor 42,4,18,82.35294117647058
+Rme Escbar,37,"Norwalk, CA",Pageant Coach,Survivor 42,3,18,88.23529411764706
+"Michael ""Mike"" Turner",58,"Hoboken, NJ",Retired Firefighter,Survivor 42,2,18,94.11764705882352
+Maryanne Oketch,24,"Ajax, ON (Canada)",Seminary Student,Survivor 42,1,18,100.0
+Mrriah Yung,28,"Philadelphia, PA",Teacher,Survivor 43,18,18,0.0
+Justine Brennan,29,"Marina del Ray, CA",Cyber Security Saleswoman,Survivor 43,17,18,5.882352941176472
+Nneka Ejere,43,"Weatherford, TX",Pharmacist,Survivor 43,16,18,11.764705882352944
+Lindsay Carmine,42,"Downingtown, PA",Pediatric Nurse,Survivor 43,15,18,17.647058823529417
+Ge Bustamante,35,"Honolulu, HI",Project Manager,Survivor 43,14,18,23.529411764705888
+"Elisabeth ""Elie"" Sctt",31,"Salt Lake City, UT",Clinical Psychologist,Survivor 43,13,18,29.411764705882348
+Dwight Mre,22,"Collierville, TN",Graduate Student,Survivor 43,12,18,35.29411764705882
+Jeanine Zheng,24,"San Francisco, CA",UX Designer,Survivor 43,11,18,41.17647058823529
+James Jnes,37,"Philadelphia, PA",Event Planner,Survivor 43,10,18,47.05882352941176
+Ryan Medran,24,"El Paso, TX",Warehouse Associate,Survivor 43,9,18,52.94117647058824
+Nelle Lambert,25,"Manchester, NH",Paralympian,Survivor 43,8,18,58.82352941176471
+Sami Layadi,19,"Las Vegas, NV",Pet Cremator,Survivor 43,7,18,64.70588235294117
+Cdy Assenmacher,35,"Honolulu, HI",Elevator Salesman,Survivor 43,6,18,70.58823529411764
+Karla Cruz Gdy,28,"Newark, DE",Educational Project Manager,Survivor 43,5,18,76.47058823529412
+Jesse Lpez,30,"Durham, NC",Political Science PhD,Survivor 43,4,18,82.35294117647058
+Owen Knight,29,"New Orleans, LA",College Admissions Director,Survivor 43,3,18,88.23529411764706
+Cassidy Clark,26,"Austin, TX",Designer,Survivor 43,2,18,94.11764705882352
+Mike Gabler,52,"Meridian, ID",Heart Valve Specialist,Survivor 43,1,18,100.0
+Bruce Perreault,46,"West Warwick, RI",Insurance Agent,Survivor 44,18,18,0.0
+Maddy Pmilla,28,"Huntingtown, MD",Charity Projects Manager,Survivor 44,17,18,5.882352941176472
+Helen Li,29,"San Francisco, CA",Product Manager,Survivor 44,16,18,11.764705882352944
+Claire Rafsn,25,"Highland Park, IL",Tech Investor,Survivor 44,15,18,17.647058823529417
+Sarah Wade,27,"Rochester, MN",Management Consultant,Survivor 44,14,18,23.529411764705888
+Matthew Grinstead-Mayle,43,"Pickerington, OH",Barbershop Owner,Survivor 44,13,18,29.411764705882348
+Jsh Wilder,34,"Cincinnati, OH",Surgical Podiatrist,Survivor 44,12,18,35.29411764705882
+"Matthew ""Matt"" Blankinship",27,"Albany, CA",Security Software Engineer,Survivor 44,11,18,41.17647058823529
+Brandn Cttm,30,"Newtown, PA",Security Specialist,Survivor 44,10,18,47.05882352941176
+Kane Fritzler,25,"Moose Jaw, SK (Canada)",Law Student,Survivor 44,9,18,52.94117647058824
+Frannie Marin,23,"St. Paul, MN",Research Coordinator,Survivor 44,8,18,58.82352941176471
+Danny Massa,32,"Bronx, NY",Firefighter,Survivor 44,7,18,64.70588235294117
+Jaime Lynn Ruiz,35,"Mesa, AZ",Yogi,Survivor 44,6,18,70.58823529411764
+Lauren Harpe,31,"Port Arthur, TX",Elementary School Teacher,Survivor 44,5,18,76.47058823529412
+Carsn Garrett,20,"Atlanta, GA",NASA Engineering Student,Survivor 44,4,18,82.35294117647058
+Carlyn Wiger,35,"North St. Paul, MN",Drug Counselor,Survivor 44,3,18,88.23529411764706
+Heidi Lagares-Greenblatt,43,"Pittsburgh, PA",Engineering Manager,Survivor 44,2,18,94.11764705882352
+"Yamil ""Yam Yam"" Arch",36,"Bayamón, Puerto Rico",Salon Owner,Survivor 44,1,18,100.0
+Hannah Rse,33,"Baltimore, MD",Therapist,Survivor 45,18,18,0.0
+Brandn Dnln,26,"Sicklerville, NJ",Content Producer,Survivor 45,17,18,5.882352941176472
+Sabiyah Brderick,28,"Jacksonville, NC",Truck Driver,Survivor 45,16,18,11.764705882352944
+Sean Edwards,35,"Provo, UT",School Principal,Survivor 45,15,18,17.647058823529417
+"Brandn ""Brand"" Meyer",23,"Seattle, WA",Software Developer,Survivor 45,14,18,23.529411764705888
+"Janani ""J. Maya"" Krishnan-Jha",24,"Los Angeles, CA",Singer,Survivor 45,13,18,29.411764705882348
+"Nichlas ""Sifu"" Alsup",30,"O'Fallon, IL",Gym Owner,Survivor 45,12,18,35.29411764705882
+Kaleb Gebrewld,29,"Vancouver, BC (Canada)",Software Sales,Survivor 45,11,18,41.17647058823529
+Kellie Nalbandian,29,"New York, NY",Critical Care Nurse,Survivor 45,10,18,47.05882352941176
+Kendra McQuarrie,31,"Steamboat Springs, CO",Bartender,Survivor 45,9,18,52.94117647058824
+Bruce Perreault,47,"West Warwick, RI",Insurance Agent,Survivor 45,8,18,58.82352941176471
+Emily Flippen,28,"Laurel, MD",Investment Analyst,Survivor 45,7,18,64.70588235294117
+Drew Basile,23,"Philadelphia, PA",Grad Student,Survivor 45,6,18,70.58823529411764
+Julie Alley,49,"Brentwood, TN",Estate Attorney,Survivor 45,5,18,76.47058823529412
+Katurah Tpps,35,"Brooklyn, NY",Civil Rights Attorney,Survivor 45,4,18,82.35294117647058
+Jake O'Kane,26,"Boston, MA",Attorney,Survivor 45,3,18,88.23529411764706
+Austin Li Cn,26,"Chicago, IL",Grad Student,Survivor 45,2,18,94.11764705882352
+"Dianelys ""Dee"" Valladares",26,"Miami, FL",Entrepreneur,Survivor 45,1,18,100.0
+David Jelinsky,22,"Las Vegas, NV",Slot Machine Salesman,Survivor 46,18,18,0.0
+"Jessica ""Jess"" Chng",37,"San Francisco, CA",Software Engineer,Survivor 46,17,18,5.882352941176472
+Randen Mntalv,41,"Orlando, FL",Aerospace Tech,Survivor 46,16,18,11.764705882352944
+Bhanu Gpal,41,"Acton, MA",IT Quality Analyst,Survivor 46,15,18,17.647058823529417
+"Jemila ""Jem"" Hussain-Adams",31,"Chicago, IL",International Brand Mentor,Survivor 46,14,18,23.529411764705888
+Mriah Gaynr,28,"San Diego, CA",Program Coordinator,Survivor 46,13,18,29.411764705882348
+Tim Spicer,31,"Atlanta, GA",College Coach,Survivor 46,12,18,35.29411764705882
+"Sdasia ""Sda"" Thmpsn",27,"Lake Hopatcong, NJ",Special Ed Teacher,Survivor 46,11,18,41.17647058823529
+Tevin Davis,24,"Richmond, VA",Actor,Survivor 46,10,18,47.05882352941176
+Hunter McKnight,28,"French Camp, MS",Science Teacher,Survivor 46,9,18,52.94117647058824
+Tiffany Nicle Ervin,33,"Elizabeth, NJ",Artist,Survivor 46,8,18,58.82352941176471
+Venus Vafa,24,"Toronto, ON (Canada)",Data Analyst,Survivor 46,7,18,64.70588235294117
+"Quintavius ""Q"" Burdette",29,"Memphis, TN",Real Estate Agent,Survivor 46,6,18,70.58823529411764
+Maria Shrime Gnzalez,48,"Dallas, TX",Parent Coach,Survivor 46,5,18,76.47058823529412
+Liz Wilcx,35,"Orlando, FL",Marketing Strategist,Survivor 46,4,18,82.35294117647058
+Ben Katzman,31,"Miami, FL",Musician,Survivor 46,3,18,88.23529411764706
+Charlie Davis,26,"Boston, MA",Law Student,Survivor 46,2,18,94.11764705882352
+Kenzie Petty,29,"Charlotte, NC",Salon Owner,Survivor 46,1,18,100.0
+Jn Lvett,42,"Los Angeles, CA",Podcast Host,Survivor 47,18,18,0.0
+"Terran ""TK"" Fster",31,"Upper Marlboro, MD",Athlete Marketing Manager,Survivor 47,17,18,5.882352941176472
+Aysha Welch,32,"Houston, TX",IT Consultant,Survivor 47,16,18,11.764705882352944
+Kishan Patel,28,"San Francisco, CA",ER Doctor,Survivor 47,15,18,17.647058823529417
+Anika Dhar,26,"Los Angeles, CA",Marketing Manager,Survivor 47,14,18,23.529411764705888
+"Jerme ""Rme"" Cney",30,"Phoenix, AZ",E-Sports Commentator,Survivor 47,13,18,29.411764705882348
+Tiyana Hallums,27,"Aiea, HI",Flight Attendant,Survivor 47,12,18,35.29411764705882
+Sierra Wright,27,"Phoenixville, PA",Nurse,Survivor 47,11,18,41.17647058823529
+"Slmn ""Sl"" Yi",43,"Norwalk, CT",Medical Device Sales,Survivor 47,10,18,47.05882352941176
+Gabe Ortis,26,"Baltimore, MD",Radio Host,Survivor 47,9,18,52.94117647058824
+Kyle Ostwald,31,"Cheboygan, MI",Construction Worker,Survivor 47,8,18,58.82352941176471
+Carline Vidmar,27,"Chicago, IL",Strategy Consultant,Survivor 47,7,18,64.70588235294117
+Andy Rueda,31,"Brooklyn, NY",AI Research Assistant,Survivor 47,6,18,70.58823529411764
+Genevieve Mushaluk,33,"Winnipeg, MB (Canada)",Corporate Lawyer,Survivor 47,5,18,76.47058823529412
+Teeny Chirichill,24,"Manahawkin, NJ",Freelance Writer,Survivor 47,4,18,82.35294117647058
+Sue Smey,59,"Putnam Valley, NY",Flight School Owner,Survivor 47,3,18,88.23529411764706
+Sam Phalen,24,"Nashville, TN",Sports Reporter,Survivor 47,2,18,94.11764705882352
+Rachel LaMnt,34,"Southfield, MI",Graphic Designer,Survivor 47,1,18,100.0
+Stephanie Berger,38,"Brooklyn, NY",Tech Product Lead,Survivor 48,18,18,0.0
+Kevin Leung,34,"Livermore, CA",Finance Manager,Survivor 48,17,18,5.882352941176472
+Justin Pippi,29,"Winthrop, MA",Pizzeria Manager,Survivor 48,16,18,11.764705882352944
+Thmas Krttinger,34,"Los Angeles, CA",Music Executive,Survivor 48,15,18,17.647058823529417
+Bianca Rses,33,"Arlington, VA",PR Consultant,Survivor 48,14,18,23.529411764705888
+Charity Nelms,34,"St. Petersburg, FL",Flight Attendant,Survivor 48,13,18,29.411764705882348
+"Saiunia ""Sai"" Hughley",30,"Simi Valley, CA",Marketing Professional,Survivor 48,12,18,35.29411764705882
+Cedrek McFadden,45,"Greenville, SC",Surgeon,Survivor 48,11,18,41.17647058823529
+Chrissy Sarnwsky,55,"Chicago, IL",Fire Lieutenant,Survivor 48,10,18,47.05882352941176
+David Kinne,39,"Buena Park, CA",Stunt Performer,Survivor 48,9,18,52.94117647058824
+Star Tmey,28,"Augusta, GA",Sales Expert,Survivor 48,8,18,58.82352941176471
+Mary Zheng,31,"Philadelphia, PA",Substance Abuse Counselor,Survivor 48,7,18,64.70588235294117
+Shauhin Davari,38,"Costa Mesa, CA",Debate Professor,Survivor 48,6,18,70.58823529411764
+Mitch Guerra,34,"Waco, TX",P.E. Coach,Survivor 48,5,18,76.47058823529412
+Kamilla Karthigesu,31,"Foster City, CA",Software Engineer,Survivor 48,4,18,82.35294117647058
+Je Hunter,45,"Sacramento, CA",Fire Captain,Survivor 48,3,18,88.23529411764706
+Eva Ericksn,24,"Providence, RI",PhD Candidate,Survivor 48,2,18,94.11764705882352
+Kyle Fraser,31,"Brooklyn, NY",Attorney,Survivor 48,1,18,100.0
+Nicle Mazull,26,"Philadelphia, PA",Financial Crime Consultant,Survivor 49,18,18,0.0
+"Kimberly ""Annie"" Davis",49,"Austin, TX",Musician,Survivor 49,17,18,5.882352941176472
+Jake Latimer,36,"St. Albert, AB (Canada)",Correctional Officer,Survivor 49,16,18,11.764705882352944
+Jeremiah Ing,39,"Toronto, ON (Canada)",Global Events Manager,Survivor 49,15,18,17.647058823529417
+Matt Williams,52,"St. George, UT",Airport Ramp Agent,Survivor 49,14,18,23.529411764705888
+Jasn Treul,32,"Santa Ana, CA",Law Clerk,Survivor 49,13,18,29.411764705882348
+Shannn Fairweather,28,"Boston, MA",Wellness Specialist,Survivor 49,12,18,35.29411764705882
+Nate Mre,47,"Hermosa Beach, CA",Film Producer,Survivor 49,11,18,41.17647058823529
+"Michelle ""MC"" Chukwujekwu",29,"San Diego, CA",Fitness Trainer,Survivor 49,10,18,47.05882352941176
+Alex Mre,26,"Washington, D.C.",Political Comms Director,Survivor 49,9,18,52.94117647058824
+Jawan Pitts,28,"Los Angeles, CA",Video Editor,Survivor 49,8,18,58.82352941176471
+Sphie Segreti,31,"New York, NY",Strategy Associate,Survivor 49,7,18,64.70588235294117
+Steven Ramm,35,"Denver, CO",Rocket Scientist,Survivor 49,6,18,70.58823529411764
+Kristina Mills,36,"Edmond, OK",MBA Career Coach,Survivor 49,5,18,76.47058823529412
+Riz Velvic,25,"Yonkers, NY",Tech Sales,Survivor 49,4,18,82.35294117647058
+Sage Ahrens-Nichls,30,"Olympia, WA",Clinical Social Worker,Survivor 49,3,18,88.23529411764706
+Sphi Balerdi,27,"Miami, FL",Entrepreneur,Survivor 49,2,18,94.11764705882352
+Savannah Luie,31,"Atlanta, GA",Former Reporter,Survivor 49,1,18,100.0
+Jenna Lewis-Dugherty,47,"Woodland, CA",Realtor,Survivor 50: In the Hands of the Fans,24,3,-1050.0
+Kyle Fraser,31,"Brooklyn, NY",Defense Attorney,Survivor 50: In the Hands of the Fans,23,3,-1000.0
+Savannah Luie,31,"Atlanta, GA",Communications & Marketing Specialist,Survivor 50: In the Hands of the Fans,22,3,-950.0
+Vytas Baskauskas,35,"Santa Monica, CA",Yoga Instructor/Math Professor,Survivor: Cambodia,20,20,0.0
+Shirin Oski,32,"San Francisco, CA",Yahoo! Executive,Survivor: Cambodia,19,20,5.263157894736848
+Peih-Gee Law,37,"San Francisco, CA",Jeweler,Survivor: Cambodia,18,20,10.526315789473683
+Jeff Varner,49,"Greensboro, NC",Internet Projects Manager,Survivor: Cambodia,17,20,15.789473684210531
+Mnica Padilla,30,"Queens, NY",Law Student,Survivor: Cambodia,16,20,21.052631578947366
+Terry Deitz,55,"Simsbury, CT",Pilot,Survivor: Cambodia,15,20,26.315789473684216
+"Yung ""W"" Hwang",31,"Newport Beach, CA",Martial Arts Instructor,Survivor: Cambodia,14,20,31.57894736842105
+"Kassandra ""Kass"" McQuillen",42,"Tehachapi, CA",Attorney,Survivor: Cambodia,13,20,36.8421052631579
+Andrew Savage,51,"San Jose, CA",Attorney,Survivor: Cambodia,12,20,42.10526315789473
+Kelly Wigleswrth,37,"Greensboro, NC",River Guide,Survivor: Cambodia,11,20,47.36842105263158
+Ciera Eastin,26,"Salem, OR",Cosmetology Student,Survivor: Cambodia,10,20,52.63157894736843
+Stephen Fishbach,36,"New York, NY",Corporate Consultant,Survivor: Cambodia,9,20,57.89473684210527
+Je Anglim,25,"Scottsdale, AZ",Jewelry Designer,Survivor: Cambodia,8,20,63.1578947368421
+Abi-Maria Gmes,35,"Los Angeles, CA",Business Student,Survivor: Cambodia,7,20,68.42105263157895
+Kimmi Kappenberg,42,"The Woodlands, TX",Bartender,Survivor: Cambodia,6,20,73.6842105263158
+Keith Nale,54,"Keithville, LA",Firefighter,Survivor: Cambodia,5,20,78.94736842105263
+Kelley Wentwrth,29,"Seattle, WA",Marketing Manager,Survivor: Cambodia,4,20,84.21052631578947
+Spencer Bledse,22,"Chicago, IL",Economics Student,Survivor: Cambodia,2,20,94.73684210526316
+"Latasha ""Tasha"" Fx",39,"St. Louis, MO",Accountant,Survivor: Cambodia,2,20,94.73684210526316
+Jeremy Cllins,37,"Foxborough, MA",Firefighter,Survivor: Cambodia,1,20,100.0
+Darnell Hamiltn,27,"Chicago, IL",Postal Worker,Survivor: Kaôh Rōng,18,18,0.0
+Jennifer Lanzetti,38,"Salt Lake City, UT",Contractor,Survivor: Kaôh Rōng,17,18,5.882352941176472
+"Elisabeth ""Liz"" Markham",27,"Brooklyn, NY",Quantitative Strategist,Survivor: Kaôh Rōng,16,18,11.764705882352944
+Caleb Reynlds,28,"Hopkinsville, KY",Army Veteran,Survivor: Kaôh Rōng,15,18,17.647058823529417
+Alecia Hlden,24,"Dallas, TX",Real Estate Agent,Survivor: Kaôh Rōng,14,18,23.529411764705888
+Anna Khait,26,"Brooklyn, NY",Professional Poker Player,Survivor: Kaôh Rōng,13,18,29.411764705882348
+Peter Baggensts,34,"Minneapolis, MN",ER Doctor,Survivor: Kaôh Rōng,12,18,35.29411764705882
+Neal Gttlieb,38,"Sausalito, CA",Ice Cream Entrepreneur,Survivor: Kaôh Rōng,11,18,41.17647058823529
+Nick Mairan,30,"Redondo Beach, CA",Personal Trainer,Survivor: Kaôh Rōng,10,18,47.05882352941176
+Debbie Wanner,49,"Reading, PA",Chemist,Survivor: Kaôh Rōng,9,18,52.94117647058824
+Sct Pllard,40,"Carmel, IN",Former NBA Player,Survivor: Kaôh Rōng,8,18,58.82352941176471
+Julia Sklwski,19,"Boston, MA",College Student,Survivor: Kaôh Rōng,7,18,64.70588235294117
+Kyle Jasn,31,"Detroit, MI",Bounty Hunter,Survivor: Kaôh Rōng,6,18,70.58823529411764
+Je Del Camp,71,"Vero Beach, FL",Former FBI Agent,Survivor: Kaôh Rōng,5,18,76.47058823529412
+Cydney Gilln,23,"Douglasville, GA",Bodybuilder,Survivor: Kaôh Rōng,4,18,82.35294117647058
+Tai Trang,51,"San Francisco, CA",Gardener,Survivor: Kaôh Rōng,3,18,88.23529411764706
+Aubry Bracc,29,"Cambridge, MA",Social Media Marketer,Survivor: Kaôh Rōng,2,18,94.11764705882352
+Michele Fitzgerald,24,"Freehold, NJ",Bartender,Survivor: Kaôh Rōng,1,18,100.0
+Rachel Ak,37,"Los Angeles, CA",Recruiting Director,Survivor: Millennials vs. Gen X,20,20,0.0
+Mari Takahashi,31,"Los Angeles, CA",Gamer,Survivor: Millennials vs. Gen X,19,20,5.263157894736848
+Paul Wachter,52,"Sugarloaf Key, FL",Boat Mechanic,Survivor: Millennials vs. Gen X,18,20,10.526315789473683
+Lucy Huang,42,"Diamond Bar, CA",Dietitian,Survivor: Millennials vs. Gen X,17,20,15.789473684210531
+"Ciandre ""CeCe"" Taylr",39,"Granada Hills, CA",Insurance Adjuster,Survivor: Millennials vs. Gen X,16,20,21.052631578947366
+"Jessica ""Figgy"" Figuera",23,"Nashville, TN",Bartender,Survivor: Millennials vs. Gen X,15,20,26.315789473684216
+Michaela Bradshaw,25,"Fort Worth, TX",Vacation Club Saleswoman,Survivor: Millennials vs. Gen X,14,20,31.57894736842105
+Michelle Schubert,28,"Yakima, WA",Missionary Recruiter,Survivor: Millennials vs. Gen X,13,20,36.8421052631579
+Taylr Lee Stcker,24,"Post Falls, ID",Snowboard Instructor,Survivor: Millennials vs. Gen X,12,20,42.10526315789473
+Chris Hammns,38,"Moore, OK",Trial Attorney,Survivor: Millennials vs. Gen X,11,20,47.36842105263158
+Jessica Lewis,37,"Voorheesville, NY",Assistant District Attorney,Survivor: Millennials vs. Gen X,10,20,52.63157894736843
+Zeke Smith,28,"Brooklyn, NY",Asset Manager,Survivor: Millennials vs. Gen X,9,20,57.89473684210527
+Will Wahl,18,"Long Valley, NJ",High School Student,Survivor: Millennials vs. Gen X,8,20,63.1578947368421
+Sunday Burquest,45,"Otsego, MN",Youth Pastor,Survivor: Millennials vs. Gen X,7,20,68.42105263157895
+"Justin ""Jay"" Starrett",27,"Fort Lauderdale, FL",Real Estate Agent,Survivor: Millennials vs. Gen X,6,20,73.6842105263158
+Bret LaBelle,42,"Dedham, MA",Police Sergeant,Survivor: Millennials vs. Gen X,5,20,78.94736842105263
+David Wright,42,"Sherman Oaks, CA",Television Writer,Survivor: Millennials vs. Gen X,4,20,84.21052631578947
+Hannah Shapir,24,"West Hollywood, CA",Barista,Survivor: Millennials vs. Gen X,2,20,94.73684210526316
+Ken McNickle,33,"Denver, CO",Model,Survivor: Millennials vs. Gen X,2,20,94.73684210526316
+Adam Klein,25,"San Francisco, CA",Homeless Shelter Manager,Survivor: Millennials vs. Gen X,1,20,100.0
+Ciera Eastin,27,"Salem, OR",Cosmetology Student,Survivor: Game Changers,20,20,0.0
+Tny Vlachs,42,"Jersey City, NJ",Police Officer,Survivor: Game Changers,19,20,5.263157894736848
+Caleb Reynlds,28,"Hopkinsville, KY",Army Veteran,Survivor: Game Changers,18,20,10.526315789473683
+Malclm Freberg,29,"Hermosa Beach, CA",Bartender,Survivor: Game Changers,17,20,15.789473684210531
+"James ""J.T."" Thmas, Jr.",31,"Mobile, AL",Cattle Rancher,Survivor: Game Changers,16,20,21.052631578947366
+Sandra Diaz-Twine,42,"Fayetteville, NC",Office Assistant,Survivor: Game Changers,15,20,26.315789473684216
+Jeff Varner,50,"High Point, NC",Internet Project Manager,Survivor: Game Changers,14,20,31.57894736842105
+Hali Frd,26,"Knoxville, TN",Law Student,Survivor: Game Changers,13,20,36.8421052631579
+Ozzy Lusth,34,"Venice, CA",Photographer,Survivor: Game Changers,12,20,42.10526315789473
+Debbie Wanner,51,"Reading, PA",Chemist,Survivor: Game Changers,11,20,47.36842105263158
+Zeke Smith,28,"Brooklyn, NY",Asset Manager,Survivor: Game Changers,10,20,52.63157894736843
+Sierra Dawn Thmas,29,"Roy, UT",Barrel Racer,Survivor: Game Changers,9,20,57.89473684210527
+Andrea Behlke,27,"New York, NY",Entertainment Host/Writer,Survivor: Game Changers,8,20,63.1578947368421
+Michaela Bradshaw,25,"Fort Worth, TX",Vacation Club Sales,Survivor: Game Changers,7,20,68.42105263157895
+Cirie Fields,45,"Norwalk, CT",Nurse,Survivor: Game Changers,6,20,73.6842105263158
+Aubry Bracc,30,"Cambridge, MA",Social Media Marketer,Survivor: Game Changers,5,20,78.94736842105263
+Tai Trang,52,"San Francisco, CA",Gardener,Survivor: Game Changers,4,20,84.21052631578947
+"Try ""Tryzan"" Rbertsn",54,"Miami, FL",Swimsuit Photographer,Survivor: Game Changers,3,20,89.47368421052632
+Brad Culpepper,47,"Tampa, FL",Attorney/Former NFL Player,Survivor: Game Changers,2,20,94.73684210526316
+Sarah Lacina,32,"Marion, IA",Police Officer,Survivor: Game Changers,1,20,100.0
+Katrina Radke,46,"Excelsior, MN",Olympian,Survivor: Heroes vs. Healers vs. Hustlers,18,18,0.0
+Simne Nguyen,25,"New York, NY",Diversity Advocate,Survivor: Heroes vs. Healers vs. Hustlers,17,18,5.882352941176472
+Patrick Bltn,24,"Auburn, AL",Small Business Owner,Survivor: Heroes vs. Healers vs. Hustlers,16,18,11.764705882352944
+Alan Ball,31,"Houston, TX",NFL Player,Survivor: Heroes vs. Healers vs. Hustlers,15,18,17.647058823529417
+Rark Luskin,27,"Santa Monica, CA",Social Worker,Survivor: Heroes vs. Healers vs. Hustlers,14,18,23.529411764705888
+"Alexandrea ""Ali"" Ellitt",24,"Los Angeles, CA",Celebrity Assistant,Survivor: Heroes vs. Healers vs. Hustlers,13,18,29.411764705882348
+Jessica Jhnstn,29,"Louisville, KY",Nurse Practitioner,Survivor: Heroes vs. Healers vs. Hustlers,12,18,35.29411764705882
+"Desiree ""Desi"" Williams",27,"Newport News, VA",Physical Therapist,Survivor: Heroes vs. Healers vs. Hustlers,11,18,41.17647058823529
+Cle Medders,24,"Little Rock, AR",Wilderness Therapy Guide,Survivor: Heroes vs. Healers vs. Hustlers,10,18,47.05882352941176
+"Jhn Paul ""JP"" Hilsabeck",28,"Los Angeles, CA",Firefighter,Survivor: Heroes vs. Healers vs. Hustlers,9,18,52.94117647058824
+Je Mena,34,"Tolland, CT",Probation Officer,Survivor: Heroes vs. Healers vs. Hustlers,8,18,58.82352941176471
+Lauren Rimmer,35,"Beaufort, NC",Fisherwoman,Survivor: Heroes vs. Healers vs. Hustlers,7,18,64.70588235294117
+Ashley Nlan,26,"Satellite Beach, FL",Lifeguard,Survivor: Heroes vs. Healers vs. Hustlers,6,18,70.58823529411764
+Mike Zahalsky,43,"Parkland, FL",Urologist,Survivor: Heroes vs. Healers vs. Hustlers,5,18,76.47058823529412
+Devn Pint,24,"Solana Beach, CA",Surf Instructor,Survivor: Heroes vs. Healers vs. Hustlers,4,18,82.35294117647058
+Ryan Ulrich,23,"North Arlington, NJ",Bellhop,Survivor: Heroes vs. Healers vs. Hustlers,3,18,88.23529411764706
+Chrissy Hfbeck,46,"Lebanon Township, NJ",Actuary,Survivor: Heroes vs. Healers vs. Hustlers,2,18,94.11764705882352
+Ben Driebergen,34,"Boise, ID",Marine,Survivor: Heroes vs. Healers vs. Hustlers,1,18,100.0
+Stephanie Gnzalez,26,"Ocala, FL",Graphic Saleswoman,Survivor: Ghost Island,20,20,0.0
+Jacb Derwin,22,"Merrick, NY",Music Teacher,Survivor: Ghost Island,19,20,5.263157894736848
+Mrgan Ricke,29,"Orlando, FL",Marine Animal Trainer,Survivor: Ghost Island,18,20,10.526315789473683
+Brendan Shapir,41,"Herndon, VA",Physical Education Teacher,Survivor: Ghost Island,17,20,15.789473684210531
+Stephanie Jhnsn,34,"Chicago, IL",Yoga Instructor,Survivor: Ghost Island,16,20,21.052631578947366
+James Lim,24,"New York, NY",Business Analyst,Survivor: Ghost Island,15,20,26.315789473684216
+Bradley Kleihege,26,"Los Angeles, CA",Law Student,Survivor: Ghost Island,14,20,31.57894736842105
+Chris Nble,27,"Brooklyn, NY",Male Model,Survivor: Ghost Island,13,20,36.8421052631579
+Libby Vincek,24,"Nashville, TN",Social Media Strategist,Survivor: Ghost Island,12,20,42.10526315789473
+Desiree Afuye,21,"Brooklyn, NY",Student,Survivor: Ghost Island,11,20,47.36842105263158
+Jenna Bwman,23,"Venice Beach, CA",Advertising Account Executive,Survivor: Ghost Island,10,20,52.63157894736843
+Michael Yerger,18,"Los Angeles, CA",Real Estate Agent,Survivor: Ghost Island,9,20,57.89473684210527
+Chelsea Twnsend,24,"Los Angeles, CA",EMT/Pro Cheerleader,Survivor: Ghost Island,8,20,63.1578947368421
+Kellyn Bechtld,31,"Denver, CO",Career Counselor,Survivor: Ghost Island,7,20,68.42105263157895
+Sebastian Nel,22,"Melbourne, FL",Fishing Guide,Survivor: Ghost Island,6,20,73.6842105263158
+Dnathan Hurley,26,"Kimper, KY",Caretaker,Survivor: Ghost Island,5,20,78.94736842105263
+Angela Perkins,42,"Cincinnati, OH",Army Veteran,Survivor: Ghost Island,4,20,84.21052631578947
+Laurel Jhnsn,29,"Minneapolis, MN",Financial Consultant,Survivor: Ghost Island,3,20,89.47368421052632
+Dmenick Abbate,38,"Nesconset, NY",Construction Supervisor,Survivor: Ghost Island,2,20,94.73684210526316
+Wendell Hlland,33,"Philadelphia, PA",Furniture Company Owner,Survivor: Ghost Island,1,20,100.0
+Pat Cusack,41,"Cohoes, NY",Maintenance Manager,Survivor: David vs. Goliath,20,20,0.0
+Jessica Peet,19,"Lakeland, FL",Waitress,Survivor: David vs. Goliath,19,20,5.263157894736848
+Jeremy Crawfrd,40,"Clover, SC",Attorney,Survivor: David vs. Goliath,18,20,10.526315789473683
+Bi Nguyen,28,"Houston, TX",Mixed Martial Arts Fighter,Survivor: David vs. Goliath,17,20,15.789473684210531
+Natalia Azqa,25,"Irvine, CA",Industrial Engineer,Survivor: David vs. Goliath,16,20,21.052631578947366
+Natalie Cle,57,"Los Angeles, CA",Publishing CEO,Survivor: David vs. Goliath,15,20,26.315789473684216
+Lyrsa Trres,36,"Boston, MA",Airline Agent,Survivor: David vs. Goliath,14,20,31.57894736842105
+Elizabeth Olsn,31,"Longview, TX",Kitchen Staff Member,Survivor: David vs. Goliath,13,20,36.8421052631579
+Jhn Hennigan,38,"Los Angeles, CA",Professional Wrestler,Survivor: David vs. Goliath,12,20,42.10526315789473
+Dan Rengering,27,"Lake Butler, FL",S.W.A.T. Officer,Survivor: David vs. Goliath,11,20,47.36842105263158
+Alec Merlin,24,"San Clemente, CA",Bartender,Survivor: David vs. Goliath,10,20,52.63157894736843
+Carl Budreaux,41,"Beaumont, TX",Truck Driver,Survivor: David vs. Goliath,9,20,57.89473684210527
+Gabby Pascuzzi,25,"St. Augustine, FL",Technical Writer,Survivor: David vs. Goliath,8,20,63.1578947368421
+Christian Hubicki,32,"Tallahassee, FL",Robotics Scientist,Survivor: David vs. Goliath,7,20,68.42105263157895
+Davie Rickenbacker,30,"Orangeburg, SC",Social Media Manager,Survivor: David vs. Goliath,6,20,73.6842105263158
+Alisn Raybuld,28,"Chapel Hill, NC",Physician,Survivor: David vs. Goliath,5,20,78.94736842105263
+Kara Kay,30,"San Diego, CA",Realtor,Survivor: David vs. Goliath,4,20,84.21052631578947
+Angelina Keeley,28,"Sparks, NV",Financial Consultant,Survivor: David vs. Goliath,3,20,89.47368421052632
+Mike White,47,"Los Angeles, CA",Filmmaker,Survivor: David vs. Goliath,2,20,94.73684210526316
+Nick Wilsn,27,"Williamsburg, KY",Public Defender,Survivor: David vs. Goliath,1,20,100.0
+Reem Daly,46,"Ashburn, VA",Sales Representative,Survivor: Edge of Extinction,18,18,0.0
+Keith Swell,19,"Durham, NC",Pre-Med Student,Survivor: Edge of Extinction,17,18,5.882352941176472
+Aubry Bracc,32,"Los Angeles, CA",Marketing Director,Survivor: Edge of Extinction,16,18,11.764705882352944
+Wendy Diaz,25,"Bell, CA",Small Business Owner,Survivor: Edge of Extinction,15,18,17.647058823529417
+Je Anglim,29,"Ogden, UT",Multimedia Artist,Survivor: Edge of Extinction,14,18,23.529411764705888
+Eric Hafemann,35,"Livermore, CA",Firefighter,Survivor: Edge of Extinction,13,18,29.411764705882348
+Julia Carter,25,"Bethesda, MD",Medical Assistant,Survivor: Edge of Extinction,12,18,35.29411764705882
+David Wright,44,"Sherman Oaks, CA",Television Writer,Survivor: Edge of Extinction,11,18,41.17647058823529
+Kelley Wentwrth,31,"Seattle, WA",Marketing Manager,Survivor: Edge of Extinction,10,18,47.05882352941176
+"Dan ""Wardg"" DaSilva",38,"Los Angeles, CA",Law Student/Former Military,Survivor: Edge of Extinction,9,18,52.94117647058824
+Rn Clark,46,"Atlanta, GA",Teacher,Survivor: Edge of Extinction,8,18,58.82352941176471
+Aurra McCreary,32,"Orlando, FL",Divorce Attorney,Survivor: Edge of Extinction,7,18,64.70588235294117
+Victria Baamnde,23,"Bronx, NY",Waitress,Survivor: Edge of Extinction,6,18,70.58823529411764
+Lauren O'Cnnell,21,"Washington, DC",Student,Survivor: Edge of Extinction,5,18,76.47058823529412
+Rick Devens,33,"Macon, GA",Morning News Anchor,Survivor: Edge of Extinction,4,18,82.35294117647058
+Julie Rsenberg,46,"New York, NY",Toymaker,Survivor: Edge of Extinction,3,18,88.23529411764706
+Gavin Whitsn,23,"Erwin, TN",YMCA Program Director,Survivor: Edge of Extinction,2,18,94.11764705882352
+Chris Underwd,25,"Greenville, SC",District Sales Manager,Survivor: Edge of Extinction,1,18,100.0
+Rnnie Bardah,35,"Henderson, NV",Poker Player,Survivor: Island of the Idols,20,20,0.0
+Mlly Byman,27,"Durham, NC",Law Student,Survivor: Island of the Idols,19,20,5.263157894736848
+Vince Mua,27,"Palo Alto, CA",Admissions Counselor,Survivor: Island of the Idols,18,20,10.526315789473683
+Chelsea Walker,26,"Los Angeles, CA",Digital Content Creator,Survivor: Island of the Idols,17,20,15.789473684210531
+Tm Laidlaw,60,"Greenwich, CT",Former NHL Player,Survivor: Island of the Idols,16,20,21.052631578947366
+Jasn Linden,32,"New York, NY",Personal Injury Attorney,Survivor: Island of the Idols,15,20,26.315789473684216
+Jack Nichting,23,"Harrisonburg, VA",Grad Student,Survivor: Island of the Idols,14,20,31.57894736842105
+Kellee Kim,29,"Philadelphia, PA",MBA Student,Survivor: Island of the Idols,13,20,36.8421052631579
+Jamal Shipman,33,"Providence, RI",College Administrator,Survivor: Island of the Idols,12,20,42.10526315789473
+Aarn Meredith,36,"Warwick, RI",Gym Owner,Survivor: Island of the Idols,11,20,47.36842105263158
+"Tra'mese ""Missy"" Byrd",24,"Tacoma, WA",Air Force Veteran,Survivor: Island of the Idols,10,20,52.63157894736843
+Elizabeth Beisel,26,"Saunderstown, RI",Olympic Medalist,Survivor: Island of the Idols,9,20,57.89473684210527
+Karishma Patel,37,"Houston, TX",Personal Injury Attorney,Survivor: Island of the Idols,8,20,63.1578947368421
+Elaine Sttt,41,"Rockholds, KY",Factory Worker,Survivor: Island of the Idols,7,20,68.42105263157895
+Dan Spil,48,"Los Angeles, CA",Talent Manager,Survivor: Island of the Idols,6,20,73.6842105263158
+Janet Carbin,59,"Palm Bay, FL",Chief Lifeguard,Survivor: Island of the Idols,5,20,78.94736842105263
+Lauren Beck,28,"Glendale, CA",Nanny,Survivor: Island of the Idols,4,20,84.21052631578947
+Nura Salman,36,"North Potomac, MD",Entrepreneur,Survivor: Island of the Idols,3,20,89.47368421052632
+Dean Kwalski,28,"New York, NY",Tech Sales,Survivor: Island of the Idols,2,20,94.73684210526316
+Tmmy Sheehan,26,"Long Beach, NY",4th Grade Teacher,Survivor: Island of the Idols,1,20,100.0
+Amber Marian,40,"Pensacola, FL",Director of Marketing & Communications,Survivor: Winners at War,20,20,0.0
+Danni Batwright,43,"Shawnee, KS",Sideline Chic Owner,Survivor: Winners at War,19,20,5.263157894736848
+Ethan Zhn,45,"Hillsborough, NH",Keynote Speaker/Social Entrepreneur,Survivor: Winners at War,18,20,10.526315789473683
+Rb Marian,43,"Pensacola, FL",Construction Worker,Survivor: Winners at War,17,20,15.789473684210531
+Parvati Shallw,36,"Los Angeles, CA",Life Coach/Speaker/Yoga Teacher,Survivor: Winners at War,16,20,21.052631578947366
+Sandra Diaz-Twine,44,"Riverview, FL",Case Manager,Survivor: Winners at War,15,20,26.315789473684216
+Yul Kwn,44,"Los Altos, CA",Product Management,Survivor: Winners at War,14,20,31.57894736842105
+Wendell Hlland,35,"Philadelphia, PA",Furniture Designer,Survivor: Winners at War,13,20,36.8421052631579
+Adam Klein,28,"Burlingame, CA",Host/Keynote Speaker,Survivor: Winners at War,12,20,42.10526315789473
+Tysn Apstl,39,"Mesa, AZ",Former Pro Cyclist/Shop Manager,Survivor: Winners at War,11,20,47.36842105263158
+Sphie Clarke,29,"Santa Monica, CA",Healthcare Consultant,Survivor: Winners at War,10,20,52.63157894736843
+Kim Spradlin-Wlfe,36,"San Antonio, TX",Interior Designer,Survivor: Winners at War,9,20,57.89473684210527
+Jeremy Cllins,41,"Foxborough, MA",Firefighter,Survivor: Winners at War,8,20,63.1578947368421
+Nick Wilsn,28,"Williamsburg, KY",Attorney,Survivor: Winners at War,7,20,68.42105263157895
+Denise Stapley,48,"Marion, IA",Sex Therapist,Survivor: Winners at War,6,20,73.6842105263158
+Ben Driebergen,36,"Boise, ID",Real Estate Agent/Stay-at-home Dad,Survivor: Winners at War,5,20,78.94736842105263
+Sarah Lacina,35,"Cedar Rapids, IA",Police Officer,Survivor: Winners at War,4,20,84.21052631578947
+Michele Fitzgerald,29,"Hoboken, NJ",Business Development Manager,Survivor: Winners at War,3,20,89.47368421052632
+Natalie Andersn,33,"Edgewater, NJ",CrossFit Trainer,Survivor: Winners at War,2,20,94.73684210526316
+Tny Vlachs,45,"Allendale, NJ",Police Officer,Survivor: Winners at War,1,20,100.0
